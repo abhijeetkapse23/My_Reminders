@@ -36,6 +36,9 @@ jobs:
           npm install --no-audit --no-fund
           npx expo install --fix
           npx expo install --check || true
+          npm ls --depth=0 || true
+          npm ls expo-modules-autolinking expo-modules-core || true
+          for f in node_modules/expo*/expo-module.config.json node_modules/@*/*/expo-module.config.json; do echo "$f: $(node -e "const c=require('./$f');const p=c.android&&c.android.publication;console.log(p?JSON.stringify(p):'-')")"; done
 
       - name: Generate native Android project
         run: npx expo prebuild --platform android --no-install --clean
