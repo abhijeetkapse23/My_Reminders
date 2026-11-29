@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "My Reminders",
+    "slug": "my-reminders",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0A0D",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0D"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.abhijeetkapse.myreminders"
+    },
+    "android": {
+      "package": "com.abhijeetkapse.myreminders",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0D"
+      },
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#D6B370"
+        }
+      ]
+    ]
+  }
+}
