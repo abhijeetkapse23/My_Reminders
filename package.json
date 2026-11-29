@@ -24,9 +24,6 @@
     "react-native": "0.86.3",
     "react-native-safe-area-context": "~5.7.0"
   },
-  "devDependencies": {
-    "@babel/core": "^7.25.0"
-  },
   "overrides": {
     "expo-font": "57.0.4"
   },
