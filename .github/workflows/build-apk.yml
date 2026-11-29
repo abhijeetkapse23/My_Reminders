@@ -32,7 +32,10 @@ jobs:
         run: echo "ANDROID_HOME=$ANDROID_SDK_ROOT" >> $GITHUB_ENV
 
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: |
+          npm install --no-audit --no-fund
+          npx expo install --fix
+          npx expo install --check || true
 
       - name: Generate native Android project
         run: npx expo prebuild --platform android --no-install --clean
